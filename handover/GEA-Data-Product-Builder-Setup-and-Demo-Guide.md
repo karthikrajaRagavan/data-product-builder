@@ -65,6 +65,23 @@ screenshot of it. If it's ever shared by mistake, delete it on that GitHub page 
    change the `UC_CATALOG` value just below.
 5. It saves by itself ("Last edit was now" at the top).
 
+**If you can't create a new catalog** (common in company workspaces), use one you already work in, for example your
+team's sandbox. Give the app its own schemas there, so nothing else is touched:
+```
+  - name: UC_CATALOG
+    value: "my_team_sandbox"
+  - name: BRONZE_SCHEMA
+    value: "gea_bronze"
+  - name: SILVER_SCHEMA
+    value: "gea_silver"
+  - name: GOLD_SCHEMA
+    value: "gea_gold"
+```
+Setup creates these schemas, plus `gea_gold_review` for reviewing each data product before it's approved. In step
+A7, **App access** may then show one line of SQL for the catalog's owner (or a Databricks admin) to run once:
+`GRANT USE CATALOG ON CATALOG …`. It gives the app no access to any data, only entry to the catalog. Send it to
+them, and click **Check again** when they've run it.
+
 ## A5. Databricks: create the app
 
 1. Left bar: **Compute**, then the **Apps** tab, then **Create app**.
@@ -80,7 +97,8 @@ screenshot of it. If it's ever shared by mistake, delete it on that GitHub page 
    - resource key **`model`** (already filled in: keep it).
    - If your list shows **Serving endpoint** instead of Model, choose it, permission **Can query**, and type **`model`**
      as the resource key.
-6. **User authorization → + Add scope →** choose **sql**. This lets the app read data as the person using it.
+6. **User authorization → + Add scope →** choose **sql**. This lets the app read data as the person using it. Add it
+   now, before you open the app for the first time.
 7. Leave **App telemetry** empty. Scroll down and click **Create app**.
 
 If you see "has reached the maximum limit of apps": delete an app you no longer need (**Compute → Apps**), or ask
@@ -107,7 +125,7 @@ turn green:
 | **GitHub token** | Paste the token from step A2 and click **Save token**. |
 | **GitHub repo** | Click **Add the starter project**. This puts the GEA dbt project and KPI library into your repo. |
 | **Catalog and schemas** | Click **Create catalog and schemas**. |
-| **App access** | Click **Give the app access**. |
+| **App access** | Click **Give the app access**. If you don't own the catalog, it then shows one line of SQL: send it to the catalog's owner (or a Databricks admin) to run once, then click **Check again**. |
 | **Sample data** | Click **Load sample data** (a minute or two). This loads about 8,000 rows of GEA safety data. |
 | **Usage records (optional)** | You can skip it. It needs a metastore admin, and the row shows the SQL to send them. |
 
@@ -203,6 +221,7 @@ Near-miss ratio per division per month for the GEA safety team, to track reporti
 
 | You see | What to do |
 |---|---|
+| Setup: **Compute (SQL warehouse)** says the app "can't act as you" (or "does not have required scopes: sql") | 1) **Compute → Apps → your app → Authorization**: make sure **User authorization** lists **sql**; add it if missing and save. 2) Open the app in a new private (incognito) window and click **Authorize** again. 3) Still red, or no User authorization section: ask your workspace admin to switch on the preview **Databricks Apps on-behalf-of-user authorization** (**Settings → Previews**). |
 | Setup: **App settings** is red | It lists what to change. Fix `app.yaml` (step A4) or the app's resources (**Compute → Apps → your app → Edit**), then **Deploy** again. |
 | Setup: "GitHub didn't accept it" | The token is wrong or expired. Make a new one (step A2) and paste it again. |
 | Setup: "it can't see that repo" | Check the repo name in `app.yaml`, and that the token's repository access includes that repo. |

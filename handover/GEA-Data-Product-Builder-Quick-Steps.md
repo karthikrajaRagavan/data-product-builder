@@ -46,6 +46,14 @@ A folder `data-product-builder` appears.
    ```
 3. Change nothing else. It saves by itself.
 
+Can't create a new catalog? Use your team's catalog with the app's own schemas:
+```
+UC_CATALOG    → my_team_sandbox
+BRONZE_SCHEMA → gea_bronze
+SILVER_SCHEMA → gea_silver
+GOLD_SCHEMA   → gea_gold
+```
+
 ### 5. Databricks: create the app
 1. **Compute** → **Apps** → **Create app** → **Create a custom app**
 2. Name: `gea-data-product-builder` → **Next**
@@ -53,7 +61,7 @@ A folder `data-product-builder` appears.
    - Serverless Starter Warehouse · Can use · key `sql-warehouse`
 4. **+ Add resource** → **Model**
    - Qwen3.5 122B A10B · Can execute · key `model`
-5. **User authorization** → **+ Add scope** → `sql`
+5. **User authorization** → **+ Add scope** → `sql` (don't skip this)
 6. Click **Create app**
 
 Keep the keys exactly as shown: `sql-warehouse` and `model`.
@@ -69,6 +77,7 @@ Keep the keys exactly as shown: `sql-warehouse` and `model`.
 2. **GitHub repo** → **Add the starter project**
 3. **Catalog and schemas** → **Create catalog and schemas**
 4. **App access** → **Give the app access**
+   - If it shows a line of SQL: send it to the catalog owner or a Databricks admin to run once → **Check again**
 5. **Sample data** → **Load sample data** (1–2 minutes)
 6. Every row is green → **Start building data products**
 
@@ -137,6 +146,10 @@ Near-miss ratio per division per month for the GEA safety team, to track reporti
 ---
 
 ## IF SOMETHING IS RED
+- **SQL warehouse** red, "can't act as you" / "required scopes: sql" →
+  1. App → **Authorization**: check that the scope `sql` is listed (add it and save if not)
+  2. Open the app in a private/incognito window → **Authorize** again
+  3. Still red → ask your Databricks admin to enable "Databricks Apps on-behalf-of-user authorization" (Settings → Previews)
 - **App settings** red → fix what it says in `app.yaml` or the app's resources → **Deploy** again
 - **GitHub token** not accepted → make a new token (step 2) and paste it again
 - **Can't create the catalog** → ask your Databricks admin
