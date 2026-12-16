@@ -1,0 +1,42 @@
+# The Data Product Builder as a Databricks App. You don't need to change this file: your values are in settings.yml.
+#
+#   databricks bundle deploy                     creates (or updates) the app and its access
+#   databricks bundle run data_product_builder   starts it
+bundle:
+  name: data-product-builder
+
+include:
+  - settings.yml
+
+resources:
+  apps:
+    data_product_builder:
+      name: ${var.app_name}
+      description: "Turns a business question into a governed data product: contract, tests, review, gold."
+      source_code_path: ./app
+      user_api_scopes: [sql]                 # the app reads Unity Catalog as the person using it
+      resources:
+        - name: sql-warehouse
+          sql_warehouse:
+            id: ${var.warehouse_id}
+            permission: CAN_USE
+        - name: serving-endpoint
+          serving_endpoint:
+            name: ${var.model}
+            permission: CAN_QUERY
+      config:
+        command: ["python", "app.py"]
+        env:
+          - {name: PLATFORM, value: databricks}
+          - {name: UC_CATALOG, value: "${var.catalog}"}
+          - {name: BRONZE_SCHEMA, value: "${var.bronze_schema}"}
+          - {name: SILVER_SCHEMA, value: "${var.silver_schema}"}
+          - {name: GOLD_SCHEMA, value: "${var.gold_schema}"}
+          - {name: GITHUB_REPO, value: "${var.github_repo}"}
+          - {name: GITHUB_SECRET, value: "${var.app_name}-github/github_token"}   # made by the app on Setup
+          - {name: ORG_NAME, value: "${var.org_name}"}
+          - {name: WAREHOUSE_ID, value_from: sql-warehouse}
+          - {name: SERVING_ENDPOINT, value_from: serving-endpoint}
+          - {name: FRONTEND_DIST, value: frontend_dist}
+          - {name: RECONCILE_EVERY, value: "60"}
+          - {name: GOLD_SYNC_EVERY, value: "120"}

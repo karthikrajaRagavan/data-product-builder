@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Data Product Builder">
+  <rect width="32" height="32" rx="7" fill="#1d4ed8"/>
+  <path d="M8 22V10h5.2c3.6 0 6 2.3 6 6s-2.4 6-6 6H8zm3-2.6h2c2 0 3.2-1.3 3.2-3.4S15 12.6 13 12.6h-2v6.8z" fill="#fff"/>
+  <circle cx="23" cy="21" r="2.2" fill="#fff"/>
+</svg>

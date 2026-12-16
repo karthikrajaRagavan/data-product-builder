@@ -1,0 +1,32 @@
+unit_id,unit_name,parent_unit_id,tree_left,tree_right,unit_level
+1,Acme Industrial (sample),,1,62,1
+10,Process Equipment,1,2,13,2
+11,Packaging Systems,1,14,25,2
+12,Food Machinery,1,26,37,2
+13,Agricultural Equipment,1,38,49,2
+14,Climate Systems,1,50,61,2
+100,Northgate Plant,10,3,4,3
+101,Harbour Plant,10,5,6,3
+102,Mill Lane Plant,10,7,8,3
+103,Eastfield Plant,10,9,10,3
+104,Cedar Creek Plant,10,11,12,3
+110,Riverside Plant,11,15,16,3
+111,Lakeside Plant,11,17,18,3
+112,Old Quarry Plant,11,19,20,3
+113,Bridgeview Plant,11,21,22,3
+114,Prairie Plant,11,23,24,3
+120,Westbrook Plant,12,27,28,3
+121,Vineyard Plant,12,29,30,3
+122,Hilltop Plant,12,31,32,3
+123,Canal Street Plant,12,33,34,3
+124,Meadow Plant,12,35,36,3
+130,Greenfield Plant,13,39,40,3
+131,Orchard Plant,13,41,42,3
+132,Plainsview Plant,13,43,44,3
+133,Foundry Road Plant,13,45,46,3
+134,Maple Plant,13,47,48,3
+140,Southport Plant,14,51,52,3
+141,Parkside Plant,14,53,54,3
+142,Birchwood Plant,14,55,56,3
+143,Sierra Plant,14,57,58,3
+144,Coastal Plant,14,59,60,3

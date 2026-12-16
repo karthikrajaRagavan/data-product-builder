@@ -1,0 +1,8 @@
+.deploy/
+.DS_Store
+__pycache__/
+*.duckdb
+.user.yml
+target/
+dbt_packages/
+logs/

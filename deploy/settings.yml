@@ -1,0 +1,42 @@
+# Your settings. Change the values after "default:", then save. If you're unsure, keep the default.
+variables:
+  app_name:
+    description: The app's name in Databricks (lowercase letters, numbers and dashes).
+    default: acme-data-product-builder
+
+  warehouse_id:
+    description: >-
+      The SQL warehouse: the compute that runs the app's queries (it isn't where data is stored). Write the name
+      exactly as it appears under SQL Warehouses in Databricks.
+    lookup:
+      warehouse: "Serverless Starter Warehouse"
+
+  model:
+    description: The AI model the assistant uses, as listed under Serving in Databricks.
+    default: databricks-qwen35-122b-a10b
+
+  catalog:
+    description: >-
+      The Unity Catalog catalog for the data: an existing one you can create schemas in, or a new name (the app's
+      Setup screen creates it if you're allowed to).
+    default: acme_demo
+
+  bronze_schema:
+    description: The schema for the raw (bronze) tables.
+    default: bronze
+
+  silver_schema:
+    description: The schema for the cleaned (silver) tables the data products are built from.
+    default: silver
+
+  gold_schema:
+    description: The schema the finished data products (gold tables) go into.
+    default: gold
+
+  github_repo:
+    description: Your GitHub repo for the data products, as owner/name (for example jane-doe/acme-data-products).
+    default: your-github-name/acme-data-products
+
+  org_name:
+    description: The name shown in the app's title.
+    default: Acme

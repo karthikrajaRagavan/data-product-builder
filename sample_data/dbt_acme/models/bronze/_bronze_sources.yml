@@ -1,0 +1,17 @@
+version: 2
+
+# Bronze: the raw Acme tables, in <catalog>.bronze on Databricks. Locally the
+# database is the DuckDB file (demo) and the tables are the seeds. The data is synthetic (sample_data/generate_sample.py).
+sources:
+  - name: bronze
+    database: "{{ env_var('UC_CATALOG', 'demo') if target.name == 'databricks' else 'demo' }}"
+    schema: bronze
+    tables:
+      - name: brz_acme_org_units
+        description: Acme's organisational units - the group, its divisions and their plants, as a nested set.
+      - name: brz_acme_incidents
+        description: Safety events as reported - near misses, unsafe conditions, injuries and damage.
+      - name: brz_acme_working_hours
+        description: Hours worked and lost days per plant per month.
+      - name: brz_acme_measures
+        description: Corrective and preventive actions - open or closed, with priority and responsible unit.

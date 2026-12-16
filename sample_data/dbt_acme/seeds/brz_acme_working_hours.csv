@@ -1,0 +1,576 @@
+company_name,division_name,plant_id,plant_name,period_start,headcount,hours_employees,hours_temporary,hours_contractors,injury_count,lost_day_count
+Acme Industrial (sample),Process Equipment,100,Northgate Plant,2025-01-01,1414.00,207309.79,12946.57,16469.68,5,44.00
+Acme Industrial (sample),Process Equipment,100,Northgate Plant,2025-02-01,1388.00,202232.53,18765.49,16452.13,4,0.00
+Acme Industrial (sample),Process Equipment,100,Northgate Plant,2025-03-01,1406.00,211790.12,18691.02,10610.77,12,18.00
+Acme Industrial (sample),Process Equipment,100,Northgate Plant,2025-04-01,1401.00,202359.80,14585.32,8802.79,6,18.00
+Acme Industrial (sample),Process Equipment,100,Northgate Plant,2025-05-01,1441.00,208919.02,14444.13,14617.08,8,3.00
+Acme Industrial (sample),Process Equipment,100,Northgate Plant,2025-06-01,1390.00,198933.78,15719.89,12147.36,2,0.00
+Acme Industrial (sample),Process Equipment,100,Northgate Plant,2025-07-01,1430.00,208095.21,22350.27,11930.10,8,21.00
+Acme Industrial (sample),Process Equipment,100,Northgate Plant,2025-08-01,1405.00,199854.26,8574.41,17119.22,4,0.00
+Acme Industrial (sample),Process Equipment,100,Northgate Plant,2025-09-01,1418.00,201094.84,16813.21,7637.97,11,42.00
+Acme Industrial (sample),Process Equipment,100,Northgate Plant,2025-10-01,1387.00,204617.52,20311.29,6243.84,1,0.00
+Acme Industrial (sample),Process Equipment,100,Northgate Plant,2025-11-01,1359.00,189449.94,21827.53,10118.70,8,0.00
+Acme Industrial (sample),Process Equipment,100,Northgate Plant,2025-12-01,1419.00,213566.47,19698.50,14645.40,11,34.00
+Acme Industrial (sample),Process Equipment,100,Northgate Plant,2026-01-01,1409.00,202746.53,16479.00,10414.44,13,26.00
+Acme Industrial (sample),Process Equipment,100,Northgate Plant,2026-02-01,1396.00,195632.94,13281.75,12730.32,5,0.00
+Acme Industrial (sample),Process Equipment,100,Northgate Plant,2026-03-01,1436.00,213503.39,12067.24,9890.74,15,14.00
+Acme Industrial (sample),Process Equipment,100,Northgate Plant,2026-04-01,1391.00,202490.28,21864.01,7742.95,8,0.00
+Acme Industrial (sample),Process Equipment,100,Northgate Plant,2026-05-01,1376.00,203254.13,19162.47,12407.89,8,37.00
+Acme Industrial (sample),Process Equipment,100,Northgate Plant,2026-06-01,1393.00,203319.46,23679.23,8153.73,10,53.00
+Acme Industrial (sample),Process Equipment,100,Northgate Plant,2026-07-01,1397.00,196242.81,10831.39,9599.14,9,23.00
+Acme Industrial (sample),Process Equipment,100,Northgate Plant,2026-08-01,1385.00,195396.77,19057.60,7276.49,6,13.00
+Acme Industrial (sample),Process Equipment,100,Northgate Plant,2026-09-01,1418.00,213780.26,21224.95,7189.83,6,0.00
+Acme Industrial (sample),Process Equipment,100,Northgate Plant,2026-10-01,1393.00,192549.73,9619.02,16010.36,6,0.00
+Acme Industrial (sample),Process Equipment,100,Northgate Plant,2026-11-01,1432.00,207487.17,12331.12,13565.69,12,83.00
+Acme Industrial (sample),Process Equipment,101,Harbour Plant,2025-01-01,526.00,77074.40,7924.45,5566.34,3,9.00
+Acme Industrial (sample),Process Equipment,101,Harbour Plant,2025-02-01,535.00,76389.66,4985.54,6007.60,2,0.00
+Acme Industrial (sample),Process Equipment,101,Harbour Plant,2025-03-01,511.00,71502.53,4070.18,3144.57,3,0.00
+Acme Industrial (sample),Process Equipment,101,Harbour Plant,2025-04-01,528.00,75815.20,8508.46,3776.87,1,0.00
+Acme Industrial (sample),Process Equipment,101,Harbour Plant,2025-05-01,523.00,77829.68,8836.47,3859.03,1,0.00
+Acme Industrial (sample),Process Equipment,101,Harbour Plant,2025-06-01,519.00,74967.99,7778.69,2818.00,4,50.00
+Acme Industrial (sample),Process Equipment,101,Harbour Plant,2025-07-01,526.00,79723.81,6432.38,3663.58,0,0.00
+Acme Industrial (sample),Process Equipment,101,Harbour Plant,2025-08-01,529.00,73438.71,6597.33,4539.77,4,0.00
+Acme Industrial (sample),Process Equipment,101,Harbour Plant,2025-09-01,516.00,72143.10,7704.97,2627.33,1,0.00
+Acme Industrial (sample),Process Equipment,101,Harbour Plant,2025-10-01,524.00,72895.89,8216.90,3716.61,0,0.00
+Acme Industrial (sample),Process Equipment,101,Harbour Plant,2025-11-01,516.00,72025.43,3171.34,3047.70,2,52.00
+Acme Industrial (sample),Process Equipment,101,Harbour Plant,2025-12-01,523.00,77283.49,8363.24,4221.02,4,17.00
+Acme Industrial (sample),Process Equipment,101,Harbour Plant,2026-01-01,535.00,80306.98,6035.91,2926.14,3,0.00
+Acme Industrial (sample),Process Equipment,101,Harbour Plant,2026-02-01,520.00,72532.26,4520.35,5469.20,1,0.00
+Acme Industrial (sample),Process Equipment,101,Harbour Plant,2026-03-01,515.00,71441.15,6580.80,2849.67,2,19.00
+Acme Industrial (sample),Process Equipment,101,Harbour Plant,2026-04-01,510.00,72026.98,8454.08,2919.64,1,0.00
+Acme Industrial (sample),Process Equipment,101,Harbour Plant,2026-05-01,535.00,77281.51,8996.36,3269.27,3,0.00
+Acme Industrial (sample),Process Equipment,101,Harbour Plant,2026-06-01,510.00,74589.24,5299.84,3089.19,3,0.00
+Acme Industrial (sample),Process Equipment,101,Harbour Plant,2026-07-01,511.00,75779.23,4624.21,3827.54,3,0.00
+Acme Industrial (sample),Process Equipment,101,Harbour Plant,2026-08-01,509.00,70588.08,6177.13,5443.64,3,29.00
+Acme Industrial (sample),Process Equipment,101,Harbour Plant,2026-09-01,535.00,76390.52,5342.99,2507.10,1,17.00
+Acme Industrial (sample),Process Equipment,101,Harbour Plant,2026-10-01,514.00,72648.51,6663.92,4173.78,4,38.00
+Acme Industrial (sample),Process Equipment,101,Harbour Plant,2026-11-01,525.00,75478.94,3310.01,4863.76,3,16.00
+Acme Industrial (sample),Process Equipment,102,Mill Lane Plant,2025-01-01,373.00,53612.26,3809.14,4823.03,3,0.00
+Acme Industrial (sample),Process Equipment,102,Mill Lane Plant,2025-02-01,382.00,56502.54,6035.57,4833.41,2,0.00
+Acme Industrial (sample),Process Equipment,102,Mill Lane Plant,2025-03-01,387.00,56478.23,2444.03,2462.15,2,16.00
+Acme Industrial (sample),Process Equipment,102,Mill Lane Plant,2025-04-01,389.00,55420.49,5984.99,1875.44,2,33.00
+Acme Industrial (sample),Process Equipment,102,Mill Lane Plant,2025-05-01,371.00,54253.84,4104.93,2616.55,2,6.00
+Acme Industrial (sample),Process Equipment,102,Mill Lane Plant,2025-06-01,381.00,56055.14,3150.41,3115.30,1,0.00
+Acme Industrial (sample),Process Equipment,102,Mill Lane Plant,2025-07-01,377.00,52859.11,2125.89,2872.49,6,37.00
+Acme Industrial (sample),Process Equipment,102,Mill Lane Plant,2025-08-01,388.00,54426.46,3061.10,4287.14,4,0.00
+Acme Industrial (sample),Process Equipment,102,Mill Lane Plant,2025-09-01,390.00,58143.95,5530.84,3449.21,2,23.00
+Acme Industrial (sample),Process Equipment,102,Mill Lane Plant,2025-10-01,389.00,54585.94,3996.03,4619.67,2,17.00
+Acme Industrial (sample),Process Equipment,102,Mill Lane Plant,2025-11-01,382.00,52814.02,2579.60,3668.63,5,54.00
+Acme Industrial (sample),Process Equipment,102,Mill Lane Plant,2025-12-01,381.00,55975.65,3138.32,3571.56,2,18.00
+Acme Industrial (sample),Process Equipment,102,Mill Lane Plant,2026-01-01,388.00,58073.53,4128.63,2785.15,1,0.00
+Acme Industrial (sample),Process Equipment,102,Mill Lane Plant,2026-02-01,382.00,53225.36,5901.06,2562.37,0,0.00
+Acme Industrial (sample),Process Equipment,102,Mill Lane Plant,2026-03-01,370.00,55188.20,5329.36,4328.32,2,0.00
+Acme Industrial (sample),Process Equipment,102,Mill Lane Plant,2026-04-01,375.00,52459.48,4310.60,4141.60,3,0.00
+Acme Industrial (sample),Process Equipment,102,Mill Lane Plant,2026-05-01,369.00,54351.10,4038.80,3357.95,3,0.00
+Acme Industrial (sample),Process Equipment,102,Mill Lane Plant,2026-06-01,376.00,56264.63,2708.79,4108.24,3,13.00
+Acme Industrial (sample),Process Equipment,102,Mill Lane Plant,2026-07-01,375.00,55419.04,2617.65,3589.23,1,0.00
+Acme Industrial (sample),Process Equipment,102,Mill Lane Plant,2026-08-01,385.00,53287.17,5336.88,3783.11,0,0.00
+Acme Industrial (sample),Process Equipment,102,Mill Lane Plant,2026-09-01,375.00,53345.90,2217.27,4571.70,5,25.00
+Acme Industrial (sample),Process Equipment,102,Mill Lane Plant,2026-10-01,381.00,55703.63,2364.26,1756.30,1,0.00
+Acme Industrial (sample),Process Equipment,102,Mill Lane Plant,2026-11-01,386.00,58411.58,2778.16,2760.38,1,0.00
+Acme Industrial (sample),Process Equipment,103,Eastfield Plant,2025-01-01,646.00,96238.17,6582.18,5905.26,3,0.00
+Acme Industrial (sample),Process Equipment,103,Eastfield Plant,2025-02-01,623.00,93283.35,5491.26,7738.73,4,0.00
+Acme Industrial (sample),Process Equipment,103,Eastfield Plant,2025-03-01,621.00,88315.80,8469.44,4985.45,1,0.00
+Acme Industrial (sample),Process Equipment,103,Eastfield Plant,2025-04-01,639.00,89981.15,7553.85,4726.19,0,0.00
+Acme Industrial (sample),Process Equipment,103,Eastfield Plant,2025-05-01,652.00,92759.88,6307.95,5879.03,4,38.00
+Acme Industrial (sample),Process Equipment,103,Eastfield Plant,2025-06-01,626.00,94787.05,5309.11,6656.14,3,2.00
+Acme Industrial (sample),Process Equipment,103,Eastfield Plant,2025-07-01,628.00,95347.86,8935.53,6265.87,2,0.00
+Acme Industrial (sample),Process Equipment,103,Eastfield Plant,2025-08-01,658.00,99296.08,7508.63,6500.93,6,0.00
+Acme Industrial (sample),Process Equipment,103,Eastfield Plant,2025-09-01,631.00,92456.15,4151.41,6420.46,3,0.00
+Acme Industrial (sample),Process Equipment,103,Eastfield Plant,2025-10-01,643.00,91112.88,4815.98,6211.53,5,29.00
+Acme Industrial (sample),Process Equipment,103,Eastfield Plant,2025-11-01,639.00,94949.52,3903.11,8385.22,0,0.00
+Acme Industrial (sample),Process Equipment,103,Eastfield Plant,2025-12-01,627.00,89293.68,6403.37,3626.27,2,25.00
+Acme Industrial (sample),Process Equipment,103,Eastfield Plant,2026-01-01,644.00,91109.74,7277.64,3387.94,1,0.00
+Acme Industrial (sample),Process Equipment,103,Eastfield Plant,2026-02-01,640.00,88381.74,8013.81,4574.57,1,0.00
+Acme Industrial (sample),Process Equipment,103,Eastfield Plant,2026-03-01,649.00,96411.58,9332.85,3976.66,3,0.00
+Acme Industrial (sample),Process Equipment,103,Eastfield Plant,2026-04-01,645.00,97348.45,9503.43,5188.70,3,0.00
+Acme Industrial (sample),Process Equipment,103,Eastfield Plant,2026-05-01,655.00,95868.46,4915.48,3070.96,6,14.00
+Acme Industrial (sample),Process Equipment,103,Eastfield Plant,2026-06-01,637.00,91660.14,5206.74,4934.05,2,0.00
+Acme Industrial (sample),Process Equipment,103,Eastfield Plant,2026-07-01,656.00,92454.37,6050.07,6238.97,3,0.00
+Acme Industrial (sample),Process Equipment,103,Eastfield Plant,2026-08-01,635.00,94167.50,10571.03,6695.08,1,0.00
+Acme Industrial (sample),Process Equipment,103,Eastfield Plant,2026-09-01,622.00,89061.75,4762.75,3304.65,0,0.00
+Acme Industrial (sample),Process Equipment,103,Eastfield Plant,2026-10-01,651.00,95171.47,10031.20,5431.95,2,0.00
+Acme Industrial (sample),Process Equipment,103,Eastfield Plant,2026-11-01,632.00,89333.65,8459.70,6587.26,6,13.00
+Acme Industrial (sample),Process Equipment,104,Cedar Creek Plant,2025-01-01,293.00,44387.04,4982.77,1665.14,1,0.00
+Acme Industrial (sample),Process Equipment,104,Cedar Creek Plant,2025-02-01,303.00,43352.32,4083.67,1468.25,2,0.00
+Acme Industrial (sample),Process Equipment,104,Cedar Creek Plant,2025-03-01,292.00,42503.74,4494.47,3050.22,1,0.00
+Acme Industrial (sample),Process Equipment,104,Cedar Creek Plant,2025-04-01,298.00,43796.53,3438.39,3577.48,1,0.00
+Acme Industrial (sample),Process Equipment,104,Cedar Creek Plant,2025-05-01,296.00,43444.46,4031.19,1787.81,3,0.00
+Acme Industrial (sample),Process Equipment,104,Cedar Creek Plant,2025-06-01,293.00,41092.18,3676.70,2236.62,1,0.00
+Acme Industrial (sample),Process Equipment,104,Cedar Creek Plant,2025-07-01,304.00,42097.34,2084.89,2251.93,4,0.00
+Acme Industrial (sample),Process Equipment,104,Cedar Creek Plant,2025-08-01,301.00,45053.60,2764.70,2704.83,1,0.00
+Acme Industrial (sample),Process Equipment,104,Cedar Creek Plant,2025-09-01,291.00,40255.90,2421.30,1935.62,1,0.00
+Acme Industrial (sample),Process Equipment,104,Cedar Creek Plant,2025-10-01,298.00,42585.39,2303.85,3500.30,1,0.00
+Acme Industrial (sample),Process Equipment,104,Cedar Creek Plant,2025-11-01,299.00,44951.71,5253.91,3718.77,4,0.00
+Acme Industrial (sample),Process Equipment,104,Cedar Creek Plant,2025-12-01,301.00,44072.39,2935.71,1763.39,2,0.00
+Acme Industrial (sample),Process Equipment,104,Cedar Creek Plant,2026-01-01,296.00,44977.03,2676.27,3336.72,2,0.00
+Acme Industrial (sample),Process Equipment,104,Cedar Creek Plant,2026-02-01,305.00,43551.75,1913.37,2243.30,0,0.00
+Acme Industrial (sample),Process Equipment,104,Cedar Creek Plant,2026-03-01,293.00,40863.44,3046.11,3162.28,4,8.00
+Acme Industrial (sample),Process Equipment,104,Cedar Creek Plant,2026-04-01,300.00,42679.81,4752.02,1347.16,3,0.00
+Acme Industrial (sample),Process Equipment,104,Cedar Creek Plant,2026-05-01,302.00,41796.53,4653.64,2079.52,2,0.00
+Acme Industrial (sample),Process Equipment,104,Cedar Creek Plant,2026-06-01,299.00,44055.78,4114.24,1650.67,1,0.00
+Acme Industrial (sample),Process Equipment,104,Cedar Creek Plant,2026-07-01,298.00,43104.60,4622.16,1945.01,1,0.00
+Acme Industrial (sample),Process Equipment,104,Cedar Creek Plant,2026-08-01,295.00,43581.53,2682.12,1398.05,3,0.00
+Acme Industrial (sample),Process Equipment,104,Cedar Creek Plant,2026-09-01,298.00,41967.94,3494.46,1274.70,1,0.00
+Acme Industrial (sample),Process Equipment,104,Cedar Creek Plant,2026-10-01,301.00,45098.10,2147.02,2845.08,2,0.00
+Acme Industrial (sample),Process Equipment,104,Cedar Creek Plant,2026-11-01,298.00,43348.67,4987.18,1441.10,2,0.00
+Acme Industrial (sample),Packaging Systems,110,Riverside Plant,2025-01-01,887.00,132670.85,12421.69,10675.34,4,0.00
+Acme Industrial (sample),Packaging Systems,110,Riverside Plant,2025-02-01,906.00,125242.27,7034.44,8857.47,7,6.00
+Acme Industrial (sample),Packaging Systems,110,Riverside Plant,2025-03-01,896.00,125897.11,9791.31,7840.77,4,21.00
+Acme Industrial (sample),Packaging Systems,110,Riverside Plant,2025-04-01,898.00,131843.15,9564.65,7027.45,2,0.00
+Acme Industrial (sample),Packaging Systems,110,Riverside Plant,2025-05-01,893.00,123768.78,7568.12,8969.35,4,3.00
+Acme Industrial (sample),Packaging Systems,110,Riverside Plant,2025-06-01,887.00,131373.08,5464.02,4743.38,8,23.00
+Acme Industrial (sample),Packaging Systems,110,Riverside Plant,2025-07-01,917.00,127517.85,9658.67,10242.44,5,0.00
+Acme Industrial (sample),Packaging Systems,110,Riverside Plant,2025-08-01,910.00,126759.48,8102.75,8045.04,4,0.00
+Acme Industrial (sample),Packaging Systems,110,Riverside Plant,2025-09-01,888.00,129295.89,10510.73,7727.26,3,0.00
+Acme Industrial (sample),Packaging Systems,110,Riverside Plant,2025-10-01,912.00,132478.51,7404.46,11476.60,9,4.00
+Acme Industrial (sample),Packaging Systems,110,Riverside Plant,2025-11-01,925.00,132860.41,10948.67,7291.18,3,24.00
+Acme Industrial (sample),Packaging Systems,110,Riverside Plant,2025-12-01,895.00,124411.87,12110.74,8228.72,3,0.00
+Acme Industrial (sample),Packaging Systems,110,Riverside Plant,2026-01-01,915.00,131025.14,12636.44,8917.11,1,0.00
+Acme Industrial (sample),Packaging Systems,110,Riverside Plant,2026-02-01,886.00,129174.64,7568.06,5938.25,4,0.00
+Acme Industrial (sample),Packaging Systems,110,Riverside Plant,2026-03-01,914.00,134144.94,13733.15,7075.55,7,9.00
+Acme Industrial (sample),Packaging Systems,110,Riverside Plant,2026-04-01,897.00,126668.28,5617.44,5019.61,6,26.00
+Acme Industrial (sample),Packaging Systems,110,Riverside Plant,2026-05-01,924.00,130927.75,15617.94,7380.19,4,10.00
+Acme Industrial (sample),Packaging Systems,110,Riverside Plant,2026-06-01,893.00,128946.31,8436.88,7752.68,6,26.00
+Acme Industrial (sample),Packaging Systems,110,Riverside Plant,2026-07-01,878.00,129386.28,15227.04,8105.70,7,14.00
+Acme Industrial (sample),Packaging Systems,110,Riverside Plant,2026-08-01,910.00,138188.08,6662.54,4366.65,2,0.00
+Acme Industrial (sample),Packaging Systems,110,Riverside Plant,2026-09-01,887.00,128598.01,7742.61,11538.16,0,0.00
+Acme Industrial (sample),Packaging Systems,110,Riverside Plant,2026-10-01,901.00,131192.36,7395.68,11434.65,4,0.00
+Acme Industrial (sample),Packaging Systems,110,Riverside Plant,2026-11-01,909.00,133498.33,8552.35,10954.14,4,18.00
+Acme Industrial (sample),Packaging Systems,111,Lakeside Plant,2025-01-01,448.00,65183.74,7623.33,5214.75,3,43.00
+Acme Industrial (sample),Packaging Systems,111,Lakeside Plant,2025-02-01,437.00,65232.73,6993.79,3203.09,1,27.00
+Acme Industrial (sample),Packaging Systems,111,Lakeside Plant,2025-03-01,453.00,66290.45,7759.58,3978.06,2,27.00
+Acme Industrial (sample),Packaging Systems,111,Lakeside Plant,2025-04-01,437.00,64113.62,4425.80,2397.81,3,57.00
+Acme Industrial (sample),Packaging Systems,111,Lakeside Plant,2025-05-01,452.00,67571.13,2890.18,3201.78,1,0.00
+Acme Industrial (sample),Packaging Systems,111,Lakeside Plant,2025-06-01,454.00,67788.73,4725.90,3700.37,4,0.00
+Acme Industrial (sample),Packaging Systems,111,Lakeside Plant,2025-07-01,458.00,63311.49,3635.11,3729.81,1,18.00
+Acme Industrial (sample),Packaging Systems,111,Lakeside Plant,2025-08-01,453.00,66332.70,3853.77,3200.22,2,29.00
+Acme Industrial (sample),Packaging Systems,111,Lakeside Plant,2025-09-01,452.00,65022.76,4574.85,3587.14,4,21.00
+Acme Industrial (sample),Packaging Systems,111,Lakeside Plant,2025-10-01,439.00,62967.80,6508.00,4364.60,1,10.00
+Acme Industrial (sample),Packaging Systems,111,Lakeside Plant,2025-11-01,451.00,64070.11,2701.19,4298.99,2,0.00
+Acme Industrial (sample),Packaging Systems,111,Lakeside Plant,2025-12-01,462.00,67030.65,3705.73,4576.52,2,0.00
+Acme Industrial (sample),Packaging Systems,111,Lakeside Plant,2026-01-01,457.00,66373.27,4807.87,4812.50,4,7.00
+Acme Industrial (sample),Packaging Systems,111,Lakeside Plant,2026-02-01,455.00,64022.71,3176.09,3035.24,1,0.00
+Acme Industrial (sample),Packaging Systems,111,Lakeside Plant,2026-03-01,462.00,67325.55,2795.94,2640.48,1,0.00
+Acme Industrial (sample),Packaging Systems,111,Lakeside Plant,2026-04-01,439.00,61677.88,6886.36,5273.12,5,9.00
+Acme Industrial (sample),Packaging Systems,111,Lakeside Plant,2026-05-01,450.00,66785.23,4419.51,2375.64,1,0.00
+Acme Industrial (sample),Packaging Systems,111,Lakeside Plant,2026-06-01,459.00,65830.64,6396.47,3446.81,1,6.00
+Acme Industrial (sample),Packaging Systems,111,Lakeside Plant,2026-07-01,446.00,66314.87,3299.80,2981.78,1,29.00
+Acme Industrial (sample),Packaging Systems,111,Lakeside Plant,2026-08-01,457.00,64133.37,5426.34,2220.89,0,0.00
+Acme Industrial (sample),Packaging Systems,111,Lakeside Plant,2026-09-01,446.00,66241.52,4383.88,3897.81,6,10.00
+Acme Industrial (sample),Packaging Systems,111,Lakeside Plant,2026-10-01,447.00,62107.10,5877.61,5268.67,0,0.00
+Acme Industrial (sample),Packaging Systems,111,Lakeside Plant,2026-11-01,454.00,63490.30,2940.50,5551.42,3,5.00
+Acme Industrial (sample),Packaging Systems,112,Old Quarry Plant,2025-01-01,402.00,60683.23,5402.27,2856.96,4,21.00
+Acme Industrial (sample),Packaging Systems,112,Old Quarry Plant,2025-02-01,413.00,61584.48,3719.37,2225.69,1,0.00
+Acme Industrial (sample),Packaging Systems,112,Old Quarry Plant,2025-03-01,399.00,55960.71,5909.50,4194.32,2,0.00
+Acme Industrial (sample),Packaging Systems,112,Old Quarry Plant,2025-04-01,406.00,59126.79,4007.50,2854.26,3,22.00
+Acme Industrial (sample),Packaging Systems,112,Old Quarry Plant,2025-05-01,403.00,60250.32,3351.69,4044.80,2,0.00
+Acme Industrial (sample),Packaging Systems,112,Old Quarry Plant,2025-06-01,403.00,60318.28,3458.60,4425.00,2,0.00
+Acme Industrial (sample),Packaging Systems,112,Old Quarry Plant,2025-07-01,411.00,59697.96,5789.43,3353.42,2,0.00
+Acme Industrial (sample),Packaging Systems,112,Old Quarry Plant,2025-08-01,401.00,59068.45,3904.89,4264.66,2,0.00
+Acme Industrial (sample),Packaging Systems,112,Old Quarry Plant,2025-09-01,418.00,60532.84,5809.65,3168.83,3,0.00
+Acme Industrial (sample),Packaging Systems,112,Old Quarry Plant,2025-10-01,413.00,60069.87,5338.34,4966.62,1,0.00
+Acme Industrial (sample),Packaging Systems,112,Old Quarry Plant,2025-11-01,409.00,58801.36,5747.35,4651.72,3,2.00
+Acme Industrial (sample),Packaging Systems,112,Old Quarry Plant,2025-12-01,406.00,60510.63,5370.96,5175.21,1,0.00
+Acme Industrial (sample),Packaging Systems,112,Old Quarry Plant,2026-01-01,421.00,62314.25,4472.16,2940.32,4,36.00
+Acme Industrial (sample),Packaging Systems,112,Old Quarry Plant,2026-02-01,400.00,58113.48,5024.52,3157.60,4,11.00
+Acme Industrial (sample),Packaging Systems,112,Old Quarry Plant,2026-03-01,399.00,59133.53,2495.48,2532.75,3,35.00
+Acme Industrial (sample),Packaging Systems,112,Old Quarry Plant,2026-04-01,417.00,57792.45,3240.87,2357.75,2,12.00
+Acme Industrial (sample),Packaging Systems,112,Old Quarry Plant,2026-05-01,398.00,59982.89,4373.42,4937.16,2,8.00
+Acme Industrial (sample),Packaging Systems,112,Old Quarry Plant,2026-06-01,405.00,60505.11,4544.19,2900.72,1,16.00
+Acme Industrial (sample),Packaging Systems,112,Old Quarry Plant,2026-07-01,412.00,60931.13,4070.03,2157.67,0,0.00
+Acme Industrial (sample),Packaging Systems,112,Old Quarry Plant,2026-08-01,417.00,59887.26,5235.53,3968.26,2,0.00
+Acme Industrial (sample),Packaging Systems,112,Old Quarry Plant,2026-09-01,403.00,56249.70,4592.48,1851.51,1,29.00
+Acme Industrial (sample),Packaging Systems,112,Old Quarry Plant,2026-10-01,406.00,56937.04,3230.88,1894.91,1,0.00
+Acme Industrial (sample),Packaging Systems,112,Old Quarry Plant,2026-11-01,422.00,63668.74,3843.48,3795.30,3,17.00
+Acme Industrial (sample),Packaging Systems,113,Bridgeview Plant,2025-01-01,776.00,116531.15,11713.67,5190.30,2,0.00
+Acme Industrial (sample),Packaging Systems,113,Bridgeview Plant,2025-02-01,757.00,114100.73,11132.17,7892.28,5,17.00
+Acme Industrial (sample),Packaging Systems,113,Bridgeview Plant,2025-03-01,769.00,112645.98,7211.75,3930.46,4,0.00
+Acme Industrial (sample),Packaging Systems,113,Bridgeview Plant,2025-04-01,755.00,104885.32,5441.12,5439.06,4,0.00
+Acme Industrial (sample),Packaging Systems,113,Bridgeview Plant,2025-05-01,753.00,104940.50,7473.74,6101.26,3,0.00
+Acme Industrial (sample),Packaging Systems,113,Bridgeview Plant,2025-06-01,751.00,113897.10,12096.38,6272.02,7,39.00
+Acme Industrial (sample),Packaging Systems,113,Bridgeview Plant,2025-07-01,753.00,113227.33,9740.52,4402.84,3,0.00
+Acme Industrial (sample),Packaging Systems,113,Bridgeview Plant,2025-08-01,754.00,105756.31,6460.82,8641.16,5,29.00
+Acme Industrial (sample),Packaging Systems,113,Bridgeview Plant,2025-09-01,741.00,105317.02,8193.90,5261.87,1,0.00
+Acme Industrial (sample),Packaging Systems,113,Bridgeview Plant,2025-10-01,746.00,110470.37,7788.76,8851.71,1,0.00
+Acme Industrial (sample),Packaging Systems,113,Bridgeview Plant,2025-11-01,738.00,111482.59,10996.97,9457.03,2,0.00
+Acme Industrial (sample),Packaging Systems,113,Bridgeview Plant,2025-12-01,751.00,104579.77,5158.99,8419.91,7,11.00
+Acme Industrial (sample),Packaging Systems,113,Bridgeview Plant,2026-01-01,756.00,111572.67,11745.31,6269.71,4,17.00
+Acme Industrial (sample),Packaging Systems,113,Bridgeview Plant,2026-02-01,755.00,107287.97,6982.50,7037.89,5,18.00
+Acme Industrial (sample),Packaging Systems,113,Bridgeview Plant,2026-03-01,751.00,111844.93,11616.48,7950.08,3,17.00
+Acme Industrial (sample),Packaging Systems,113,Bridgeview Plant,2026-04-01,767.00,112679.98,13156.21,4072.84,3,0.00
+Acme Industrial (sample),Packaging Systems,113,Bridgeview Plant,2026-05-01,748.00,104471.67,11903.55,4655.16,8,23.00
+Acme Industrial (sample),Packaging Systems,113,Bridgeview Plant,2026-06-01,743.00,109640.57,10519.95,8970.60,5,30.00
+Acme Industrial (sample),Packaging Systems,113,Bridgeview Plant,2026-07-01,763.00,115107.97,5291.28,6434.80,4,42.00
+Acme Industrial (sample),Packaging Systems,113,Bridgeview Plant,2026-08-01,759.00,109595.10,11873.54,8318.00,2,29.00
+Acme Industrial (sample),Packaging Systems,113,Bridgeview Plant,2026-09-01,741.00,112408.38,8493.56,5420.89,5,29.00
+Acme Industrial (sample),Packaging Systems,113,Bridgeview Plant,2026-10-01,770.00,108264.54,5338.78,8135.38,5,15.00
+Acme Industrial (sample),Packaging Systems,113,Bridgeview Plant,2026-11-01,761.00,110335.66,6711.88,6649.18,3,0.00
+Acme Industrial (sample),Packaging Systems,114,Prairie Plant,2025-01-01,284.00,40863.65,2208.65,2172.02,2,9.00
+Acme Industrial (sample),Packaging Systems,114,Prairie Plant,2025-02-01,280.00,41366.42,4366.79,2000.35,1,0.00
+Acme Industrial (sample),Packaging Systems,114,Prairie Plant,2025-03-01,277.00,40914.80,3240.28,2261.57,0,0.00
+Acme Industrial (sample),Packaging Systems,114,Prairie Plant,2025-04-01,284.00,42139.56,2035.49,3489.26,4,0.00
+Acme Industrial (sample),Packaging Systems,114,Prairie Plant,2025-05-01,282.00,39354.12,3793.31,3413.75,0,0.00
+Acme Industrial (sample),Packaging Systems,114,Prairie Plant,2025-06-01,280.00,40140.83,3898.51,1395.76,0,0.00
+Acme Industrial (sample),Packaging Systems,114,Prairie Plant,2025-07-01,281.00,42105.49,3671.37,3119.49,2,13.00
+Acme Industrial (sample),Packaging Systems,114,Prairie Plant,2025-08-01,284.00,40219.86,2722.63,1857.20,3,0.00
+Acme Industrial (sample),Packaging Systems,114,Prairie Plant,2025-09-01,278.00,38759.54,3457.08,1607.84,1,0.00
+Acme Industrial (sample),Packaging Systems,114,Prairie Plant,2025-10-01,284.00,41654.13,4711.70,2975.07,2,0.00
+Acme Industrial (sample),Packaging Systems,114,Prairie Plant,2025-11-01,274.00,40522.11,2027.20,3231.89,0,0.00
+Acme Industrial (sample),Packaging Systems,114,Prairie Plant,2025-12-01,280.00,41700.72,3667.79,2064.80,2,0.00
+Acme Industrial (sample),Packaging Systems,114,Prairie Plant,2026-01-01,274.00,39187.84,4332.91,2853.86,1,0.00
+Acme Industrial (sample),Packaging Systems,114,Prairie Plant,2026-02-01,276.00,39047.43,4278.47,1934.56,2,23.00
+Acme Industrial (sample),Packaging Systems,114,Prairie Plant,2026-03-01,282.00,40292.84,3015.88,3605.19,1,0.00
+Acme Industrial (sample),Packaging Systems,114,Prairie Plant,2026-04-01,284.00,42762.44,3493.66,2724.82,3,0.00
+Acme Industrial (sample),Packaging Systems,114,Prairie Plant,2026-05-01,273.00,39174.07,2544.00,3168.36,1,26.00
+Acme Industrial (sample),Packaging Systems,114,Prairie Plant,2026-06-01,287.00,39631.30,2079.94,2246.34,1,0.00
+Acme Industrial (sample),Packaging Systems,114,Prairie Plant,2026-07-01,274.00,39577.15,3449.27,3545.74,1,0.00
+Acme Industrial (sample),Packaging Systems,114,Prairie Plant,2026-08-01,284.00,40616.07,1790.05,3297.40,1,0.00
+Acme Industrial (sample),Packaging Systems,114,Prairie Plant,2026-09-01,288.00,42536.50,2848.80,3799.42,2,0.00
+Acme Industrial (sample),Packaging Systems,114,Prairie Plant,2026-10-01,287.00,42786.93,3369.77,1938.16,0,0.00
+Acme Industrial (sample),Packaging Systems,114,Prairie Plant,2026-11-01,278.00,40575.92,4239.95,3032.84,0,0.00
+Acme Industrial (sample),Food Machinery,120,Westbrook Plant,2025-01-01,606.00,88153.02,9288.98,7362.42,2,0.00
+Acme Industrial (sample),Food Machinery,120,Westbrook Plant,2025-02-01,612.00,85880.10,6614.15,4539.45,4,0.00
+Acme Industrial (sample),Food Machinery,120,Westbrook Plant,2025-03-01,615.00,86241.53,8771.33,5312.74,2,0.00
+Acme Industrial (sample),Food Machinery,120,Westbrook Plant,2025-04-01,613.00,90905.59,7022.62,5382.17,1,6.00
+Acme Industrial (sample),Food Machinery,120,Westbrook Plant,2025-05-01,603.00,88574.83,10617.60,5824.44,2,0.00
+Acme Industrial (sample),Food Machinery,120,Westbrook Plant,2025-06-01,596.00,83400.93,8716.78,7340.07,3,25.00
+Acme Industrial (sample),Food Machinery,120,Westbrook Plant,2025-07-01,605.00,84893.30,8064.69,7630.98,4,16.00
+Acme Industrial (sample),Food Machinery,120,Westbrook Plant,2025-08-01,599.00,86427.43,5653.05,5851.81,2,14.00
+Acme Industrial (sample),Food Machinery,120,Westbrook Plant,2025-09-01,600.00,85428.43,9740.80,7352.53,5,13.00
+Acme Industrial (sample),Food Machinery,120,Westbrook Plant,2025-10-01,592.00,89857.10,10116.55,5529.48,3,0.00
+Acme Industrial (sample),Food Machinery,120,Westbrook Plant,2025-11-01,595.00,85821.70,4007.83,3370.75,4,0.00
+Acme Industrial (sample),Food Machinery,120,Westbrook Plant,2025-12-01,614.00,88870.70,7509.18,6947.17,2,15.00
+Acme Industrial (sample),Food Machinery,120,Westbrook Plant,2026-01-01,603.00,86930.86,8608.06,2966.69,3,0.00
+Acme Industrial (sample),Food Machinery,120,Westbrook Plant,2026-02-01,608.00,84243.49,4568.54,4232.11,2,0.00
+Acme Industrial (sample),Food Machinery,120,Westbrook Plant,2026-03-01,618.00,91740.89,9581.88,6364.35,2,0.00
+Acme Industrial (sample),Food Machinery,120,Westbrook Plant,2026-04-01,608.00,84156.96,9634.04,6066.74,3,0.00
+Acme Industrial (sample),Food Machinery,120,Westbrook Plant,2026-05-01,622.00,91776.22,5694.92,5789.75,8,10.00
+Acme Industrial (sample),Food Machinery,120,Westbrook Plant,2026-06-01,621.00,94185.23,4873.12,2922.53,5,1.00
+Acme Industrial (sample),Food Machinery,120,Westbrook Plant,2026-07-01,594.00,89274.38,6715.96,5946.54,3,0.00
+Acme Industrial (sample),Food Machinery,120,Westbrook Plant,2026-08-01,613.00,85025.98,8125.29,5826.64,1,0.00
+Acme Industrial (sample),Food Machinery,120,Westbrook Plant,2026-09-01,626.00,91147.59,4402.29,6335.29,5,0.00
+Acme Industrial (sample),Food Machinery,120,Westbrook Plant,2026-10-01,627.00,94710.98,8269.85,2869.76,3,0.00
+Acme Industrial (sample),Food Machinery,120,Westbrook Plant,2026-11-01,619.00,86555.65,7829.52,3003.52,2,0.00
+Acme Industrial (sample),Food Machinery,121,Vineyard Plant,2025-01-01,324.00,44795.69,2461.49,2557.10,2,0.00
+Acme Industrial (sample),Food Machinery,121,Vineyard Plant,2025-02-01,338.00,49002.65,4484.88,2128.57,0,0.00
+Acme Industrial (sample),Food Machinery,121,Vineyard Plant,2025-03-01,332.00,48760.41,2430.41,3537.46,3,9.00
+Acme Industrial (sample),Food Machinery,121,Vineyard Plant,2025-04-01,337.00,51113.97,3380.83,1734.96,1,0.00
+Acme Industrial (sample),Food Machinery,121,Vineyard Plant,2025-05-01,339.00,50868.15,5701.57,1909.78,1,0.00
+Acme Industrial (sample),Food Machinery,121,Vineyard Plant,2025-06-01,328.00,47897.94,3099.11,1504.89,2,0.00
+Acme Industrial (sample),Food Machinery,121,Vineyard Plant,2025-07-01,329.00,48504.07,2516.51,2165.89,1,0.00
+Acme Industrial (sample),Food Machinery,121,Vineyard Plant,2025-08-01,330.00,47402.75,4781.82,2798.26,1,0.00
+Acme Industrial (sample),Food Machinery,121,Vineyard Plant,2025-09-01,323.00,45904.43,2711.62,1955.70,3,0.00
+Acme Industrial (sample),Food Machinery,121,Vineyard Plant,2025-10-01,321.00,46245.79,4728.71,3514.42,3,10.00
+Acme Industrial (sample),Food Machinery,121,Vineyard Plant,2025-11-01,325.00,46360.63,2744.30,3139.31,3,50.00
+Acme Industrial (sample),Food Machinery,121,Vineyard Plant,2025-12-01,321.00,46921.83,3003.41,2098.96,1,21.00
+Acme Industrial (sample),Food Machinery,121,Vineyard Plant,2026-01-01,329.00,47248.37,3997.38,3881.75,0,0.00
+Acme Industrial (sample),Food Machinery,121,Vineyard Plant,2026-02-01,325.00,48590.49,2773.55,4115.11,2,27.00
+Acme Industrial (sample),Food Machinery,121,Vineyard Plant,2026-03-01,328.00,46222.19,2689.73,2151.52,3,27.00
+Acme Industrial (sample),Food Machinery,121,Vineyard Plant,2026-04-01,326.00,45703.88,3588.52,3581.39,1,0.00
+Acme Industrial (sample),Food Machinery,121,Vineyard Plant,2026-05-01,321.00,44911.18,3347.82,2776.13,3,0.00
+Acme Industrial (sample),Food Machinery,121,Vineyard Plant,2026-06-01,333.00,48700.88,2545.54,4098.06,2,0.00
+Acme Industrial (sample),Food Machinery,121,Vineyard Plant,2026-07-01,332.00,47319.73,4953.14,3501.54,2,20.00
+Acme Industrial (sample),Food Machinery,121,Vineyard Plant,2026-08-01,336.00,47423.75,4752.13,4042.60,1,0.00
+Acme Industrial (sample),Food Machinery,121,Vineyard Plant,2026-09-01,330.00,48251.44,5432.90,2896.92,1,18.00
+Acme Industrial (sample),Food Machinery,121,Vineyard Plant,2026-10-01,335.00,48279.35,2410.92,4068.77,0,0.00
+Acme Industrial (sample),Food Machinery,121,Vineyard Plant,2026-11-01,326.00,49451.08,4899.01,2480.75,5,29.00
+Acme Industrial (sample),Food Machinery,122,Hilltop Plant,2025-01-01,265.00,38824.35,1870.32,3419.12,1,8.00
+Acme Industrial (sample),Food Machinery,122,Hilltop Plant,2025-02-01,266.00,37860.66,4538.70,2431.31,3,0.00
+Acme Industrial (sample),Food Machinery,122,Hilltop Plant,2025-03-01,259.00,36185.18,2919.80,2621.34,3,0.00
+Acme Industrial (sample),Food Machinery,122,Hilltop Plant,2025-04-01,258.00,37680.12,3194.03,2767.16,0,0.00
+Acme Industrial (sample),Food Machinery,122,Hilltop Plant,2025-05-01,255.00,36361.64,3794.34,2927.33,1,0.00
+Acme Industrial (sample),Food Machinery,122,Hilltop Plant,2025-06-01,264.00,37128.40,3797.62,3209.74,1,0.00
+Acme Industrial (sample),Food Machinery,122,Hilltop Plant,2025-07-01,267.00,39779.77,1595.76,1675.14,4,9.00
+Acme Industrial (sample),Food Machinery,122,Hilltop Plant,2025-08-01,267.00,37578.65,3333.12,2457.71,3,16.00
+Acme Industrial (sample),Food Machinery,122,Hilltop Plant,2025-09-01,266.00,39803.33,4221.52,1797.80,1,0.00
+Acme Industrial (sample),Food Machinery,122,Hilltop Plant,2025-10-01,261.00,36984.92,1699.93,1383.23,2,12.00
+Acme Industrial (sample),Food Machinery,122,Hilltop Plant,2025-11-01,258.00,38532.04,1654.13,2894.74,2,18.00
+Acme Industrial (sample),Food Machinery,122,Hilltop Plant,2025-12-01,263.00,37158.66,2279.40,3127.79,1,1.00
+Acme Industrial (sample),Food Machinery,122,Hilltop Plant,2026-01-01,258.00,37768.04,2826.17,2873.08,2,0.00
+Acme Industrial (sample),Food Machinery,122,Hilltop Plant,2026-02-01,253.00,37722.44,4437.13,1817.69,1,4.00
+Acme Industrial (sample),Food Machinery,122,Hilltop Plant,2026-03-01,258.00,36426.69,2737.75,1889.39,1,0.00
+Acme Industrial (sample),Food Machinery,122,Hilltop Plant,2026-04-01,261.00,36544.60,2273.68,1141.19,0,0.00
+Acme Industrial (sample),Food Machinery,122,Hilltop Plant,2026-05-01,258.00,36213.14,1855.47,2804.77,1,0.00
+Acme Industrial (sample),Food Machinery,122,Hilltop Plant,2026-06-01,267.00,39000.01,2015.49,2461.93,1,0.00
+Acme Industrial (sample),Food Machinery,122,Hilltop Plant,2026-07-01,267.00,40301.27,4566.65,3511.75,1,0.00
+Acme Industrial (sample),Food Machinery,122,Hilltop Plant,2026-08-01,264.00,38125.69,2638.94,2447.39,0,0.00
+Acme Industrial (sample),Food Machinery,122,Hilltop Plant,2026-09-01,261.00,38701.12,4289.22,2793.76,1,27.00
+Acme Industrial (sample),Food Machinery,122,Hilltop Plant,2026-10-01,266.00,40119.96,3962.01,2395.84,0,0.00
+Acme Industrial (sample),Food Machinery,122,Hilltop Plant,2026-11-01,254.00,35771.87,1644.59,2773.87,3,0.00
+Acme Industrial (sample),Food Machinery,123,Canal Street Plant,2025-01-01,352.00,51624.64,5193.58,3114.57,7,20.00
+Acme Industrial (sample),Food Machinery,123,Canal Street Plant,2025-02-01,346.00,52294.17,3689.61,3357.99,1,0.00
+Acme Industrial (sample),Food Machinery,123,Canal Street Plant,2025-03-01,349.00,49213.75,4087.76,2293.50,2,0.00
+Acme Industrial (sample),Food Machinery,123,Canal Street Plant,2025-04-01,353.00,52465.17,3024.85,1611.84,1,0.00
+Acme Industrial (sample),Food Machinery,123,Canal Street Plant,2025-05-01,347.00,51013.74,3087.54,1829.99,2,0.00
+Acme Industrial (sample),Food Machinery,123,Canal Street Plant,2025-06-01,354.00,49831.08,3368.79,2532.65,2,0.00
+Acme Industrial (sample),Food Machinery,123,Canal Street Plant,2025-07-01,352.00,49218.67,4213.61,3564.60,1,6.00
+Acme Industrial (sample),Food Machinery,123,Canal Street Plant,2025-08-01,343.00,48104.09,2983.22,4144.41,1,0.00
+Acme Industrial (sample),Food Machinery,123,Canal Street Plant,2025-09-01,348.00,52874.93,5730.41,4752.53,3,0.00
+Acme Industrial (sample),Food Machinery,123,Canal Street Plant,2025-10-01,352.00,50812.14,4350.11,1910.96,1,0.00
+Acme Industrial (sample),Food Machinery,123,Canal Street Plant,2025-11-01,348.00,49143.69,5205.72,2808.74,3,4.00
+Acme Industrial (sample),Food Machinery,123,Canal Street Plant,2025-12-01,360.00,53475.66,3589.60,3722.59,4,0.00
+Acme Industrial (sample),Food Machinery,123,Canal Street Plant,2026-01-01,349.00,48842.30,3483.92,1613.13,1,0.00
+Acme Industrial (sample),Food Machinery,123,Canal Street Plant,2026-02-01,348.00,50389.29,3415.28,3840.38,1,0.00
+Acme Industrial (sample),Food Machinery,123,Canal Street Plant,2026-03-01,348.00,51536.71,3415.98,3177.98,3,0.00
+Acme Industrial (sample),Food Machinery,123,Canal Street Plant,2026-04-01,358.00,54192.02,6465.67,3783.50,3,21.00
+Acme Industrial (sample),Food Machinery,123,Canal Street Plant,2026-05-01,351.00,52713.63,2494.87,2891.72,0,0.00
+Acme Industrial (sample),Food Machinery,123,Canal Street Plant,2026-06-01,356.00,50000.67,3757.94,2715.99,0,0.00
+Acme Industrial (sample),Food Machinery,123,Canal Street Plant,2026-07-01,346.00,51330.85,2174.15,3774.74,2,5.00
+Acme Industrial (sample),Food Machinery,123,Canal Street Plant,2026-08-01,343.00,49606.22,4871.03,1621.39,2,0.00
+Acme Industrial (sample),Food Machinery,123,Canal Street Plant,2026-09-01,350.00,50880.60,2866.62,2754.11,1,0.00
+Acme Industrial (sample),Food Machinery,123,Canal Street Plant,2026-10-01,347.00,49335.70,3137.06,2109.03,1,0.00
+Acme Industrial (sample),Food Machinery,123,Canal Street Plant,2026-11-01,344.00,47812.45,3301.63,1849.62,3,0.00
+Acme Industrial (sample),Food Machinery,124,Meadow Plant,2025-01-01,236.00,35785.61,3053.53,1607.18,0,0.00
+Acme Industrial (sample),Food Machinery,124,Meadow Plant,2025-02-01,243.00,34356.94,3069.51,1463.98,3,9.00
+Acme Industrial (sample),Food Machinery,124,Meadow Plant,2025-03-01,239.00,33785.45,2777.04,2061.87,0,0.00
+Acme Industrial (sample),Food Machinery,124,Meadow Plant,2025-04-01,233.00,35374.14,3506.51,1999.43,3,28.00
+Acme Industrial (sample),Food Machinery,124,Meadow Plant,2025-05-01,243.00,36385.75,3969.55,2297.96,2,0.00
+Acme Industrial (sample),Food Machinery,124,Meadow Plant,2025-06-01,243.00,34534.17,2777.59,1330.64,1,0.00
+Acme Industrial (sample),Food Machinery,124,Meadow Plant,2025-07-01,241.00,35071.40,2307.86,2993.90,0,0.00
+Acme Industrial (sample),Food Machinery,124,Meadow Plant,2025-08-01,246.00,36089.31,3627.40,1595.20,0,0.00
+Acme Industrial (sample),Food Machinery,124,Meadow Plant,2025-09-01,247.00,35890.24,1701.61,2062.15,0,0.00
+Acme Industrial (sample),Food Machinery,124,Meadow Plant,2025-10-01,245.00,34619.63,3615.50,2026.34,1,0.00
+Acme Industrial (sample),Food Machinery,124,Meadow Plant,2025-11-01,244.00,36072.86,4205.79,1479.83,3,26.00
+Acme Industrial (sample),Food Machinery,124,Meadow Plant,2025-12-01,238.00,33876.99,3810.27,1251.45,1,0.00
+Acme Industrial (sample),Food Machinery,124,Meadow Plant,2026-01-01,243.00,35800.56,3456.50,2766.25,0,0.00
+Acme Industrial (sample),Food Machinery,124,Meadow Plant,2026-02-01,244.00,36628.47,2604.89,1115.49,2,3.00
+Acme Industrial (sample),Food Machinery,124,Meadow Plant,2026-03-01,238.00,35688.47,1467.10,1278.42,3,24.00
+Acme Industrial (sample),Food Machinery,124,Meadow Plant,2026-04-01,239.00,34856.13,3712.86,1609.41,1,0.00
+Acme Industrial (sample),Food Machinery,124,Meadow Plant,2026-05-01,239.00,35559.75,2337.35,1916.37,1,0.00
+Acme Industrial (sample),Food Machinery,124,Meadow Plant,2026-06-01,244.00,35328.72,2128.81,2585.13,1,15.00
+Acme Industrial (sample),Food Machinery,124,Meadow Plant,2026-07-01,241.00,35114.30,3537.11,2639.24,0,0.00
+Acme Industrial (sample),Food Machinery,124,Meadow Plant,2026-08-01,239.00,36091.15,4322.34,2012.65,1,0.00
+Acme Industrial (sample),Food Machinery,124,Meadow Plant,2026-09-01,238.00,36143.68,2963.70,1543.67,2,0.00
+Acme Industrial (sample),Food Machinery,124,Meadow Plant,2026-10-01,235.00,34723.59,3465.09,1325.35,1,0.00
+Acme Industrial (sample),Food Machinery,124,Meadow Plant,2026-11-01,242.00,34533.85,2474.89,2185.98,2,0.00
+Acme Industrial (sample),Agricultural Equipment,130,Greenfield Plant,2025-01-01,698.00,100232.89,5816.98,3072.19,5,0.00
+Acme Industrial (sample),Agricultural Equipment,130,Greenfield Plant,2025-02-01,678.00,96321.70,7946.47,8215.81,4,10.00
+Acme Industrial (sample),Agricultural Equipment,130,Greenfield Plant,2025-03-01,675.00,100496.30,10731.32,8502.82,1,0.00
+Acme Industrial (sample),Agricultural Equipment,130,Greenfield Plant,2025-04-01,699.00,101981.98,11224.30,4646.10,4,0.00
+Acme Industrial (sample),Agricultural Equipment,130,Greenfield Plant,2025-05-01,670.00,101456.56,7777.50,6321.80,4,4.00
+Acme Industrial (sample),Agricultural Equipment,130,Greenfield Plant,2025-06-01,672.00,101343.80,7592.93,3672.89,5,22.00
+Acme Industrial (sample),Agricultural Equipment,130,Greenfield Plant,2025-07-01,695.00,104275.97,5062.77,8210.76,5,13.00
+Acme Industrial (sample),Agricultural Equipment,130,Greenfield Plant,2025-08-01,704.00,100227.06,10298.27,8801.92,3,13.00
+Acme Industrial (sample),Agricultural Equipment,130,Greenfield Plant,2025-09-01,702.00,104440.25,9887.59,6612.92,4,31.00
+Acme Industrial (sample),Agricultural Equipment,130,Greenfield Plant,2025-10-01,702.00,103737.41,7032.93,3692.95,1,16.00
+Acme Industrial (sample),Agricultural Equipment,130,Greenfield Plant,2025-11-01,698.00,98030.68,10599.34,7328.65,8,16.00
+Acme Industrial (sample),Agricultural Equipment,130,Greenfield Plant,2025-12-01,684.00,100641.75,10375.23,3353.81,3,0.00
+Acme Industrial (sample),Agricultural Equipment,130,Greenfield Plant,2026-01-01,680.00,102465.86,9229.60,4249.76,5,28.00
+Acme Industrial (sample),Agricultural Equipment,130,Greenfield Plant,2026-02-01,688.00,98667.76,8188.53,6221.80,3,0.00
+Acme Industrial (sample),Agricultural Equipment,130,Greenfield Plant,2026-03-01,685.00,96569.15,11584.89,5588.09,3,0.00
+Acme Industrial (sample),Agricultural Equipment,130,Greenfield Plant,2026-04-01,671.00,93344.12,4841.14,6198.95,1,0.00
+Acme Industrial (sample),Agricultural Equipment,130,Greenfield Plant,2026-05-01,705.00,99300.39,5320.09,5538.51,2,25.00
+Acme Industrial (sample),Agricultural Equipment,130,Greenfield Plant,2026-06-01,670.00,100369.14,5175.41,4962.83,5,28.00
+Acme Industrial (sample),Agricultural Equipment,130,Greenfield Plant,2026-07-01,693.00,96021.51,6757.32,7372.41,7,0.00
+Acme Industrial (sample),Agricultural Equipment,130,Greenfield Plant,2026-08-01,697.00,99570.76,9247.70,6515.36,5,29.00
+Acme Industrial (sample),Agricultural Equipment,130,Greenfield Plant,2026-09-01,689.00,102460.06,10017.85,6315.04,4,9.00
+Acme Industrial (sample),Agricultural Equipment,130,Greenfield Plant,2026-10-01,695.00,101058.83,8250.73,4586.34,6,28.00
+Acme Industrial (sample),Agricultural Equipment,130,Greenfield Plant,2026-11-01,671.00,93352.68,5964.99,8152.90,2,15.00
+Acme Industrial (sample),Agricultural Equipment,131,Orchard Plant,2025-01-01,295.00,43302.73,2732.60,1550.04,3,0.00
+Acme Industrial (sample),Agricultural Equipment,131,Orchard Plant,2025-02-01,307.00,42606.29,2094.35,3781.23,0,0.00
+Acme Industrial (sample),Agricultural Equipment,131,Orchard Plant,2025-03-01,298.00,43575.95,4296.58,3191.15,2,0.00
+Acme Industrial (sample),Agricultural Equipment,131,Orchard Plant,2025-04-01,305.00,44959.02,1874.31,3291.65,0,0.00
+Acme Industrial (sample),Agricultural Equipment,131,Orchard Plant,2025-05-01,303.00,43520.86,2727.91,2892.19,1,22.00
+Acme Industrial (sample),Agricultural Equipment,131,Orchard Plant,2025-06-01,292.00,42264.82,3660.70,1300.25,0,0.00
+Acme Industrial (sample),Agricultural Equipment,131,Orchard Plant,2025-07-01,304.00,42462.98,2720.74,1367.99,3,0.00
+Acme Industrial (sample),Agricultural Equipment,131,Orchard Plant,2025-08-01,294.00,41836.37,2254.11,2840.54,0,0.00
+Acme Industrial (sample),Agricultural Equipment,131,Orchard Plant,2025-09-01,299.00,42528.63,5003.79,2338.47,1,21.00
+Acme Industrial (sample),Agricultural Equipment,131,Orchard Plant,2025-10-01,294.00,43728.40,4340.60,3211.29,2,0.00
+Acme Industrial (sample),Agricultural Equipment,131,Orchard Plant,2025-11-01,306.00,44142.50,2189.67,3128.61,1,0.00
+Acme Industrial (sample),Agricultural Equipment,131,Orchard Plant,2025-12-01,302.00,44520.31,2523.50,2810.20,4,29.00
+Acme Industrial (sample),Agricultural Equipment,131,Orchard Plant,2026-01-01,296.00,44801.83,2117.30,3334.91,3,0.00
+Acme Industrial (sample),Agricultural Equipment,131,Orchard Plant,2026-02-01,308.00,43251.14,3313.07,1359.08,0,0.00
+Acme Industrial (sample),Agricultural Equipment,131,Orchard Plant,2026-03-01,292.00,43486.71,4137.01,2170.72,2,18.00
+Acme Industrial (sample),Agricultural Equipment,131,Orchard Plant,2026-04-01,297.00,41313.85,4637.38,1244.92,3,13.00
+Acme Industrial (sample),Agricultural Equipment,131,Orchard Plant,2026-05-01,307.00,43563.87,3700.66,3452.84,3,25.00
+Acme Industrial (sample),Agricultural Equipment,131,Orchard Plant,2026-06-01,300.00,45109.35,3200.89,1651.73,2,6.00
+Acme Industrial (sample),Agricultural Equipment,131,Orchard Plant,2026-07-01,309.00,43391.59,2949.65,3785.50,0,0.00
+Acme Industrial (sample),Agricultural Equipment,131,Orchard Plant,2026-08-01,294.00,44513.25,4437.88,3370.37,0,0.00
+Acme Industrial (sample),Agricultural Equipment,131,Orchard Plant,2026-09-01,292.00,43949.60,2650.97,3921.44,0,0.00
+Acme Industrial (sample),Agricultural Equipment,131,Orchard Plant,2026-10-01,291.00,43975.24,4090.94,1863.46,2,0.00
+Acme Industrial (sample),Agricultural Equipment,131,Orchard Plant,2026-11-01,305.00,43694.81,4360.84,2294.52,1,0.00
+Acme Industrial (sample),Agricultural Equipment,132,Plainsview Plant,2025-01-01,329.00,47887.94,5215.04,1832.97,3,0.00
+Acme Industrial (sample),Agricultural Equipment,132,Plainsview Plant,2025-02-01,339.00,47444.97,5134.18,3071.89,2,3.00
+Acme Industrial (sample),Agricultural Equipment,132,Plainsview Plant,2025-03-01,327.00,45173.01,2209.36,3457.46,3,0.00
+Acme Industrial (sample),Agricultural Equipment,132,Plainsview Plant,2025-04-01,336.00,49605.18,2237.29,4130.71,0,0.00
+Acme Industrial (sample),Agricultural Equipment,132,Plainsview Plant,2025-05-01,329.00,45425.55,2358.19,2387.90,4,0.00
+Acme Industrial (sample),Agricultural Equipment,132,Plainsview Plant,2025-06-01,323.00,45454.07,1846.16,1951.03,2,0.00
+Acme Industrial (sample),Agricultural Equipment,132,Plainsview Plant,2025-07-01,328.00,45920.75,3326.87,3801.45,0,0.00
+Acme Industrial (sample),Agricultural Equipment,132,Plainsview Plant,2025-08-01,335.00,50473.29,4355.21,4012.33,2,0.00
+Acme Industrial (sample),Agricultural Equipment,132,Plainsview Plant,2025-09-01,327.00,47445.21,5326.37,2048.50,2,0.00
+Acme Industrial (sample),Agricultural Equipment,132,Plainsview Plant,2025-10-01,338.00,49913.47,3507.83,1829.99,1,19.00
+Acme Industrial (sample),Agricultural Equipment,132,Plainsview Plant,2025-11-01,338.00,50297.76,2925.97,2789.34,1,0.00
+Acme Industrial (sample),Agricultural Equipment,132,Plainsview Plant,2025-12-01,335.00,50285.24,2466.32,1996.41,1,0.00
+Acme Industrial (sample),Agricultural Equipment,132,Plainsview Plant,2026-01-01,323.00,45468.38,4925.86,3568.21,3,0.00
+Acme Industrial (sample),Agricultural Equipment,132,Plainsview Plant,2026-02-01,333.00,46869.84,3392.84,2653.42,3,0.00
+Acme Industrial (sample),Agricultural Equipment,132,Plainsview Plant,2026-03-01,322.00,46506.20,4452.09,4117.81,0,0.00
+Acme Industrial (sample),Agricultural Equipment,132,Plainsview Plant,2026-04-01,331.00,46490.03,3578.90,3057.45,2,0.00
+Acme Industrial (sample),Agricultural Equipment,132,Plainsview Plant,2026-05-01,327.00,46390.70,4543.84,3337.60,0,0.00
+Acme Industrial (sample),Agricultural Equipment,132,Plainsview Plant,2026-06-01,322.00,48439.63,1941.50,2318.54,4,0.00
+Acme Industrial (sample),Agricultural Equipment,132,Plainsview Plant,2026-07-01,325.00,48274.53,2811.29,2194.89,1,0.00
+Acme Industrial (sample),Agricultural Equipment,132,Plainsview Plant,2026-08-01,323.00,46259.05,2753.40,2913.98,0,0.00
+Acme Industrial (sample),Agricultural Equipment,132,Plainsview Plant,2026-09-01,331.00,50173.37,4951.53,3718.84,0,0.00
+Acme Industrial (sample),Agricultural Equipment,132,Plainsview Plant,2026-10-01,338.00,46862.96,5186.11,2927.72,2,0.00
+Acme Industrial (sample),Agricultural Equipment,132,Plainsview Plant,2026-11-01,336.00,48094.71,3882.30,3060.08,2,19.00
+Acme Industrial (sample),Agricultural Equipment,133,Foundry Road Plant,2025-01-01,430.00,62798.98,7057.51,4050.86,1,26.00
+Acme Industrial (sample),Agricultural Equipment,133,Foundry Road Plant,2025-02-01,424.00,61776.43,6610.79,1936.70,0,0.00
+Acme Industrial (sample),Agricultural Equipment,133,Foundry Road Plant,2025-03-01,425.00,58802.87,5638.15,3584.19,2,0.00
+Acme Industrial (sample),Agricultural Equipment,133,Foundry Road Plant,2025-04-01,417.00,59815.86,3053.14,2511.56,2,0.00
+Acme Industrial (sample),Agricultural Equipment,133,Foundry Road Plant,2025-05-01,409.00,57086.97,3580.47,2580.21,3,17.00
+Acme Industrial (sample),Agricultural Equipment,133,Foundry Road Plant,2025-06-01,413.00,61921.61,5113.02,2860.88,0,0.00
+Acme Industrial (sample),Agricultural Equipment,133,Foundry Road Plant,2025-07-01,429.00,63618.92,5584.04,4118.16,2,0.00
+Acme Industrial (sample),Agricultural Equipment,133,Foundry Road Plant,2025-08-01,411.00,59610.16,3094.77,2586.50,2,23.00
+Acme Industrial (sample),Agricultural Equipment,133,Foundry Road Plant,2025-09-01,419.00,61963.28,3197.64,4186.78,0,0.00
+Acme Industrial (sample),Agricultural Equipment,133,Foundry Road Plant,2025-10-01,428.00,59368.96,4412.56,3989.38,3,0.00
+Acme Industrial (sample),Agricultural Equipment,133,Foundry Road Plant,2025-11-01,431.00,63998.71,6564.17,5363.60,2,0.00
+Acme Industrial (sample),Agricultural Equipment,133,Foundry Road Plant,2025-12-01,409.00,60060.66,2990.29,4187.73,1,0.00
+Acme Industrial (sample),Agricultural Equipment,133,Foundry Road Plant,2026-01-01,410.00,58195.95,5958.49,3678.86,3,0.00
+Acme Industrial (sample),Agricultural Equipment,133,Foundry Road Plant,2026-02-01,414.00,59446.15,6472.86,4995.64,3,0.00
+Acme Industrial (sample),Agricultural Equipment,133,Foundry Road Plant,2026-03-01,414.00,61649.24,4053.30,4920.73,4,0.00
+Acme Industrial (sample),Agricultural Equipment,133,Foundry Road Plant,2026-04-01,418.00,60814.00,6348.55,2971.17,3,0.00
+Acme Industrial (sample),Agricultural Equipment,133,Foundry Road Plant,2026-05-01,417.00,62370.44,4682.54,3482.05,3,0.00
+Acme Industrial (sample),Agricultural Equipment,133,Foundry Road Plant,2026-06-01,417.00,62884.35,6328.81,4756.58,4,35.00
+Acme Industrial (sample),Agricultural Equipment,133,Foundry Road Plant,2026-07-01,425.00,58950.45,4113.99,2210.85,2,7.00
+Acme Industrial (sample),Agricultural Equipment,133,Foundry Road Plant,2026-08-01,425.00,64316.49,5832.30,4229.61,1,0.00
+Acme Industrial (sample),Agricultural Equipment,133,Foundry Road Plant,2026-09-01,426.00,61850.11,2709.01,3316.12,1,18.00
+Acme Industrial (sample),Agricultural Equipment,133,Foundry Road Plant,2026-10-01,411.00,61370.20,4994.11,4276.25,1,0.00
+Acme Industrial (sample),Agricultural Equipment,133,Foundry Road Plant,2026-11-01,409.00,58898.34,2363.60,5213.95,3,0.00
+Acme Industrial (sample),Agricultural Equipment,134,Maple Plant,2025-01-01,191.00,26601.99,2183.06,2040.45,1,0.00
+Acme Industrial (sample),Agricultural Equipment,134,Maple Plant,2025-02-01,189.00,27342.07,3217.70,2195.55,0,0.00
+Acme Industrial (sample),Agricultural Equipment,134,Maple Plant,2025-03-01,194.00,27241.45,2202.55,955.19,1,0.00
+Acme Industrial (sample),Agricultural Equipment,134,Maple Plant,2025-04-01,189.00,28707.51,2394.31,1377.69,1,0.00
+Acme Industrial (sample),Agricultural Equipment,134,Maple Plant,2025-05-01,190.00,28102.13,1472.54,2018.17,0,0.00
+Acme Industrial (sample),Agricultural Equipment,134,Maple Plant,2025-06-01,195.00,28446.84,2560.56,1377.28,1,0.00
+Acme Industrial (sample),Agricultural Equipment,134,Maple Plant,2025-07-01,185.00,27678.39,2126.95,2405.95,1,0.00
+Acme Industrial (sample),Agricultural Equipment,134,Maple Plant,2025-08-01,195.00,28886.78,1695.46,899.09,1,0.00
+Acme Industrial (sample),Agricultural Equipment,134,Maple Plant,2025-09-01,187.00,27455.98,2164.89,862.38,2,0.00
+Acme Industrial (sample),Agricultural Equipment,134,Maple Plant,2025-10-01,193.00,26775.51,2855.59,896.89,0,0.00
+Acme Industrial (sample),Agricultural Equipment,134,Maple Plant,2025-11-01,192.00,27164.92,1930.38,1400.37,1,30.00
+Acme Industrial (sample),Agricultural Equipment,134,Maple Plant,2025-12-01,192.00,28438.59,1845.74,1554.07,0,0.00
+Acme Industrial (sample),Agricultural Equipment,134,Maple Plant,2026-01-01,186.00,27170.00,3227.47,1737.62,2,23.00
+Acme Industrial (sample),Agricultural Equipment,134,Maple Plant,2026-02-01,195.00,28409.10,1325.12,1547.46,3,0.00
+Acme Industrial (sample),Agricultural Equipment,134,Maple Plant,2026-03-01,192.00,26661.96,1784.13,1089.46,0,0.00
+Acme Industrial (sample),Agricultural Equipment,134,Maple Plant,2026-04-01,190.00,26283.74,2147.51,1385.27,1,0.00
+Acme Industrial (sample),Agricultural Equipment,134,Maple Plant,2026-05-01,187.00,27670.27,2625.95,2240.37,0,0.00
+Acme Industrial (sample),Agricultural Equipment,134,Maple Plant,2026-06-01,186.00,28017.31,2263.87,1033.36,1,0.00
+Acme Industrial (sample),Agricultural Equipment,134,Maple Plant,2026-07-01,189.00,27626.84,2124.22,1496.21,1,8.00
+Acme Industrial (sample),Agricultural Equipment,134,Maple Plant,2026-08-01,185.00,27310.28,1362.92,840.63,3,0.00
+Acme Industrial (sample),Agricultural Equipment,134,Maple Plant,2026-09-01,192.00,26846.96,3181.94,1817.22,3,0.00
+Acme Industrial (sample),Agricultural Equipment,134,Maple Plant,2026-10-01,191.00,27975.14,3070.42,843.91,1,0.00
+Acme Industrial (sample),Agricultural Equipment,134,Maple Plant,2026-11-01,195.00,28921.32,1288.14,1498.28,2,0.00
+Acme Industrial (sample),Climate Systems,140,Southport Plant,2025-01-01,550.00,77460.09,4991.87,2478.98,1,4.00
+Acme Industrial (sample),Climate Systems,140,Southport Plant,2025-02-01,568.00,85713.30,4445.09,5025.28,1,0.00
+Acme Industrial (sample),Climate Systems,140,Southport Plant,2025-03-01,559.00,77833.14,6846.14,3225.47,3,9.00
+Acme Industrial (sample),Climate Systems,140,Southport Plant,2025-04-01,553.00,77055.54,8762.56,5252.05,2,10.00
+Acme Industrial (sample),Climate Systems,140,Southport Plant,2025-05-01,560.00,82699.57,9791.41,4604.76,5,0.00
+Acme Industrial (sample),Climate Systems,140,Southport Plant,2025-06-01,573.00,85090.40,4628.40,2807.69,3,8.00
+Acme Industrial (sample),Climate Systems,140,Southport Plant,2025-07-01,555.00,82937.86,7098.37,2595.29,9,0.00
+Acme Industrial (sample),Climate Systems,140,Southport Plant,2025-08-01,576.00,82407.49,4596.57,6719.50,3,0.00
+Acme Industrial (sample),Climate Systems,140,Southport Plant,2025-09-01,565.00,78644.26,9261.69,4269.48,2,0.00
+Acme Industrial (sample),Climate Systems,140,Southport Plant,2025-10-01,572.00,79755.28,8438.78,6745.33,0,0.00
+Acme Industrial (sample),Climate Systems,140,Southport Plant,2025-11-01,563.00,79514.50,5576.93,4678.13,3,0.00
+Acme Industrial (sample),Climate Systems,140,Southport Plant,2025-12-01,552.00,77596.66,6778.10,3630.85,5,51.00
+Acme Industrial (sample),Climate Systems,140,Southport Plant,2026-01-01,558.00,78711.65,9360.15,2759.46,1,0.00
+Acme Industrial (sample),Climate Systems,140,Southport Plant,2026-02-01,550.00,82249.37,9397.09,5190.01,2,13.00
+Acme Industrial (sample),Climate Systems,140,Southport Plant,2026-03-01,551.00,82833.05,6603.86,6612.29,3,0.00
+Acme Industrial (sample),Climate Systems,140,Southport Plant,2026-04-01,552.00,79479.55,6049.15,2386.60,0,0.00
+Acme Industrial (sample),Climate Systems,140,Southport Plant,2026-05-01,555.00,83850.69,6911.03,5506.10,3,0.00
+Acme Industrial (sample),Climate Systems,140,Southport Plant,2026-06-01,558.00,79029.63,8643.33,2823.02,2,0.00
+Acme Industrial (sample),Climate Systems,140,Southport Plant,2026-07-01,563.00,84279.56,7568.29,3478.15,2,21.00
+Acme Industrial (sample),Climate Systems,140,Southport Plant,2026-08-01,567.00,85331.94,6949.30,2830.52,6,28.00
+Acme Industrial (sample),Climate Systems,140,Southport Plant,2026-09-01,569.00,86076.31,8268.12,5986.15,3,0.00
+Acme Industrial (sample),Climate Systems,140,Southport Plant,2026-10-01,556.00,79054.64,6720.91,3451.95,3,0.00
+Acme Industrial (sample),Climate Systems,140,Southport Plant,2026-11-01,569.00,81693.80,5830.44,4918.97,2,0.00
+Acme Industrial (sample),Climate Systems,141,Parkside Plant,2025-01-01,460.00,64008.77,4929.56,2850.97,1,0.00
+Acme Industrial (sample),Climate Systems,141,Parkside Plant,2025-02-01,456.00,68059.15,5756.74,2100.98,3,0.00
+Acme Industrial (sample),Climate Systems,141,Parkside Plant,2025-03-01,474.00,71302.90,3954.92,3102.58,2,0.00
+Acme Industrial (sample),Climate Systems,141,Parkside Plant,2025-04-01,472.00,70334.17,6507.35,2527.44,4,17.00
+Acme Industrial (sample),Climate Systems,141,Parkside Plant,2025-05-01,481.00,69140.67,3101.33,6080.86,3,0.00
+Acme Industrial (sample),Climate Systems,141,Parkside Plant,2025-06-01,479.00,71046.93,3675.57,4632.73,3,0.00
+Acme Industrial (sample),Climate Systems,141,Parkside Plant,2025-07-01,469.00,68878.94,8198.03,2959.69,0,0.00
+Acme Industrial (sample),Climate Systems,141,Parkside Plant,2025-08-01,474.00,67231.49,7511.11,4278.53,4,0.00
+Acme Industrial (sample),Climate Systems,141,Parkside Plant,2025-09-01,473.00,67399.86,4187.35,4610.93,5,33.00
+Acme Industrial (sample),Climate Systems,141,Parkside Plant,2025-10-01,456.00,68627.06,5269.95,5240.90,4,0.00
+Acme Industrial (sample),Climate Systems,141,Parkside Plant,2025-11-01,464.00,66662.29,4204.40,2417.41,3,27.00
+Acme Industrial (sample),Climate Systems,141,Parkside Plant,2025-12-01,456.00,68662.97,3856.34,2694.21,1,0.00
+Acme Industrial (sample),Climate Systems,141,Parkside Plant,2026-01-01,478.00,72167.95,7816.13,2334.86,2,26.00
+Acme Industrial (sample),Climate Systems,141,Parkside Plant,2026-02-01,460.00,66967.30,6452.34,2166.43,1,0.00
+Acme Industrial (sample),Climate Systems,141,Parkside Plant,2026-03-01,462.00,67342.94,3851.33,3161.13,1,6.00
+Acme Industrial (sample),Climate Systems,141,Parkside Plant,2026-04-01,464.00,67945.17,3510.38,5539.78,2,0.00
+Acme Industrial (sample),Climate Systems,141,Parkside Plant,2026-05-01,456.00,68336.60,6114.19,4021.65,3,0.00
+Acme Industrial (sample),Climate Systems,141,Parkside Plant,2026-06-01,484.00,70481.11,4978.90,5578.31,6,13.00
+Acme Industrial (sample),Climate Systems,141,Parkside Plant,2026-07-01,461.00,64865.76,3828.39,3156.51,1,0.00
+Acme Industrial (sample),Climate Systems,141,Parkside Plant,2026-08-01,471.00,66102.35,2875.17,5404.45,2,20.00
+Acme Industrial (sample),Climate Systems,141,Parkside Plant,2026-09-01,475.00,70694.92,8152.73,3444.54,0,0.00
+Acme Industrial (sample),Climate Systems,141,Parkside Plant,2026-10-01,472.00,67712.82,5549.88,4540.13,3,41.00
+Acme Industrial (sample),Climate Systems,141,Parkside Plant,2026-11-01,459.00,68223.12,3297.15,2272.33,4,47.00
+Acme Industrial (sample),Climate Systems,142,Birchwood Plant,2025-01-01,513.00,75379.96,7263.47,5851.00,4,56.00
+Acme Industrial (sample),Climate Systems,142,Birchwood Plant,2025-02-01,513.00,73409.96,7741.88,3857.51,2,27.00
+Acme Industrial (sample),Climate Systems,142,Birchwood Plant,2025-03-01,534.00,79689.34,7497.22,4475.62,1,0.00
+Acme Industrial (sample),Climate Systems,142,Birchwood Plant,2025-04-01,511.00,74140.41,8687.35,3380.05,0,0.00
+Acme Industrial (sample),Climate Systems,142,Birchwood Plant,2025-05-01,528.00,79915.54,9430.02,5751.44,3,1.00
+Acme Industrial (sample),Climate Systems,142,Birchwood Plant,2025-06-01,505.00,74420.99,8826.64,3554.33,3,0.00
+Acme Industrial (sample),Climate Systems,142,Birchwood Plant,2025-07-01,530.00,79339.83,8081.51,3892.19,6,16.00
+Acme Industrial (sample),Climate Systems,142,Birchwood Plant,2025-08-01,531.00,75031.32,4514.90,4100.75,2,23.00
+Acme Industrial (sample),Climate Systems,142,Birchwood Plant,2025-09-01,535.00,75331.67,5540.75,3028.61,5,26.00
+Acme Industrial (sample),Climate Systems,142,Birchwood Plant,2025-10-01,535.00,76176.25,7179.61,5963.46,1,0.00
+Acme Industrial (sample),Climate Systems,142,Birchwood Plant,2025-11-01,536.00,76822.50,5443.34,5882.34,3,6.00
+Acme Industrial (sample),Climate Systems,142,Birchwood Plant,2025-12-01,528.00,73712.89,8655.86,3205.86,3,0.00
+Acme Industrial (sample),Climate Systems,142,Birchwood Plant,2026-01-01,521.00,77963.50,3780.35,6082.85,6,7.00
+Acme Industrial (sample),Climate Systems,142,Birchwood Plant,2026-02-01,527.00,78312.66,7372.54,5200.32,1,0.00
+Acme Industrial (sample),Climate Systems,142,Birchwood Plant,2026-03-01,507.00,76354.02,4424.30,6829.56,6,8.00
+Acme Industrial (sample),Climate Systems,142,Birchwood Plant,2026-04-01,526.00,75906.75,3959.17,6158.98,1,0.00
+Acme Industrial (sample),Climate Systems,142,Birchwood Plant,2026-05-01,535.00,77124.05,5841.27,4777.79,1,0.00
+Acme Industrial (sample),Climate Systems,142,Birchwood Plant,2026-06-01,523.00,72778.32,7940.41,2655.07,3,0.00
+Acme Industrial (sample),Climate Systems,142,Birchwood Plant,2026-07-01,532.00,76493.04,7705.52,5742.95,2,19.00
+Acme Industrial (sample),Climate Systems,142,Birchwood Plant,2026-08-01,528.00,78101.98,5537.28,4153.27,5,14.00
+Acme Industrial (sample),Climate Systems,142,Birchwood Plant,2026-09-01,526.00,78492.10,8990.05,5692.71,4,16.00
+Acme Industrial (sample),Climate Systems,142,Birchwood Plant,2026-10-01,516.00,72511.00,4802.01,3843.38,0,0.00
+Acme Industrial (sample),Climate Systems,142,Birchwood Plant,2026-11-01,529.00,73868.25,8213.34,5734.22,1,0.00
+Acme Industrial (sample),Climate Systems,143,Sierra Plant,2025-01-01,378.00,56730.37,6588.24,4654.39,3,24.00
+Acme Industrial (sample),Climate Systems,143,Sierra Plant,2025-02-01,375.00,55041.79,2488.63,3897.41,2,0.00
+Acme Industrial (sample),Climate Systems,143,Sierra Plant,2025-03-01,382.00,53254.02,2922.06,1738.38,4,0.00
+Acme Industrial (sample),Climate Systems,143,Sierra Plant,2025-04-01,374.00,55308.02,4301.41,4478.07,4,14.00
+Acme Industrial (sample),Climate Systems,143,Sierra Plant,2025-05-01,374.00,56371.64,5883.13,4188.85,2,0.00
+Acme Industrial (sample),Climate Systems,143,Sierra Plant,2025-06-01,379.00,54696.17,3277.31,2694.56,2,0.00
+Acme Industrial (sample),Climate Systems,143,Sierra Plant,2025-07-01,372.00,56370.28,5862.25,3458.36,2,24.00
+Acme Industrial (sample),Climate Systems,143,Sierra Plant,2025-08-01,382.00,57426.17,4641.56,4782.66,3,24.00
+Acme Industrial (sample),Climate Systems,143,Sierra Plant,2025-09-01,375.00,52092.68,2368.70,4278.79,1,10.00
+Acme Industrial (sample),Climate Systems,143,Sierra Plant,2025-10-01,378.00,52697.42,5409.90,4510.87,0,0.00
+Acme Industrial (sample),Climate Systems,143,Sierra Plant,2025-11-01,386.00,55380.34,3888.42,1939.00,3,0.00
+Acme Industrial (sample),Climate Systems,143,Sierra Plant,2025-12-01,380.00,56308.77,4634.03,2738.16,0,0.00
+Acme Industrial (sample),Climate Systems,143,Sierra Plant,2026-01-01,383.00,53840.72,5974.16,1649.66,3,0.00
+Acme Industrial (sample),Climate Systems,143,Sierra Plant,2026-02-01,380.00,56109.34,4866.19,3916.72,2,0.00
+Acme Industrial (sample),Climate Systems,143,Sierra Plant,2026-03-01,374.00,55014.17,3231.50,4497.30,1,0.00
+Acme Industrial (sample),Climate Systems,143,Sierra Plant,2026-04-01,385.00,57805.29,4813.05,4595.52,1,0.00
+Acme Industrial (sample),Climate Systems,143,Sierra Plant,2026-05-01,378.00,55038.02,3274.31,3805.00,3,11.00
+Acme Industrial (sample),Climate Systems,143,Sierra Plant,2026-06-01,385.00,54548.38,4494.44,2193.66,3,0.00
+Acme Industrial (sample),Climate Systems,143,Sierra Plant,2026-07-01,375.00,54818.92,5206.97,3790.65,3,10.00
+Acme Industrial (sample),Climate Systems,143,Sierra Plant,2026-08-01,375.00,53207.18,3478.06,4675.13,3,0.00
+Acme Industrial (sample),Climate Systems,143,Sierra Plant,2026-09-01,374.00,54880.47,2693.52,4903.27,1,0.00
+Acme Industrial (sample),Climate Systems,143,Sierra Plant,2026-10-01,380.00,52824.52,2458.93,4125.86,3,0.00
+Acme Industrial (sample),Climate Systems,143,Sierra Plant,2026-11-01,390.00,57003.39,5335.65,3997.04,3,5.00
+Acme Industrial (sample),Climate Systems,144,Coastal Plant,2025-01-01,443.00,62508.28,6738.55,3655.40,1,5.00
+Acme Industrial (sample),Climate Systems,144,Coastal Plant,2025-02-01,461.00,67371.88,6495.23,2560.09,1,0.00
+Acme Industrial (sample),Climate Systems,144,Coastal Plant,2025-03-01,453.00,66076.89,7214.76,2999.81,1,0.00
+Acme Industrial (sample),Climate Systems,144,Coastal Plant,2025-04-01,461.00,65624.32,7721.19,3456.52,2,25.00
+Acme Industrial (sample),Climate Systems,144,Coastal Plant,2025-05-01,459.00,65096.36,4408.54,3694.74,3,5.00
+Acme Industrial (sample),Climate Systems,144,Coastal Plant,2025-06-01,448.00,64430.45,7056.02,5612.10,1,0.00
+Acme Industrial (sample),Climate Systems,144,Coastal Plant,2025-07-01,460.00,63850.10,2749.95,4845.37,5,41.00
+Acme Industrial (sample),Climate Systems,144,Coastal Plant,2025-08-01,456.00,65345.68,7249.31,3670.91,2,0.00
+Acme Industrial (sample),Climate Systems,144,Coastal Plant,2025-09-01,443.00,63222.73,7105.57,5488.56,5,4.00
+Acme Industrial (sample),Climate Systems,144,Coastal Plant,2025-10-01,457.00,63438.62,4944.48,4866.37,2,28.00
+Acme Industrial (sample),Climate Systems,144,Coastal Plant,2025-11-01,449.00,63404.38,3803.38,5368.97,4,19.00
+Acme Industrial (sample),Climate Systems,144,Coastal Plant,2025-12-01,450.00,67063.88,4960.60,3087.20,4,0.00
+Acme Industrial (sample),Climate Systems,144,Coastal Plant,2026-01-01,441.00,61673.93,2698.82,1910.59,4,8.00
+Acme Industrial (sample),Climate Systems,144,Coastal Plant,2026-02-01,454.00,68830.36,7342.73,4496.26,4,0.00
+Acme Industrial (sample),Climate Systems,144,Coastal Plant,2026-03-01,450.00,68145.58,6610.60,4152.11,2,0.00
+Acme Industrial (sample),Climate Systems,144,Coastal Plant,2026-04-01,461.00,65650.18,5758.95,2240.14,1,0.00
+Acme Industrial (sample),Climate Systems,144,Coastal Plant,2026-05-01,455.00,68781.27,3822.78,3708.73,2,0.00
+Acme Industrial (sample),Climate Systems,144,Coastal Plant,2026-06-01,457.00,64004.83,2603.12,2210.90,5,6.00
+Acme Industrial (sample),Climate Systems,144,Coastal Plant,2026-07-01,450.00,65723.51,7092.82,4804.49,3,56.00
+Acme Industrial (sample),Climate Systems,144,Coastal Plant,2026-08-01,444.00,65070.76,4562.49,4285.01,3,21.00
+Acme Industrial (sample),Climate Systems,144,Coastal Plant,2026-09-01,442.00,66162.00,5005.81,4642.36,0,0.00
+Acme Industrial (sample),Climate Systems,144,Coastal Plant,2026-10-01,452.00,66221.62,7300.38,5062.01,4,0.00
+Acme Industrial (sample),Climate Systems,144,Coastal Plant,2026-11-01,440.00,62729.24,7310.71,5259.21,1,0.00
